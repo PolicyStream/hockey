@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Hockey sign-ups</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏒</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <h1>🏒 Hockey sign-ups</h1>
+      <p class="lede">Pick the games you want. We'll register you the moment spots open.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div id="notice" class="notice" hidden></div>
+
+    <section id="setup" hidden>
+      <h2>Almost there</h2>
+      <p>This page needs your personal link to work. Please open the link you were sent by text or email.</p>
+    </section>
+
+    <section id="mine" hidden>
+      <h2>Your games</h2>
+      <ul id="mine-list" class="mine"></ul>
+    </section>
+
+    <section id="all" hidden>
+      <div class="section-head">
+        <h2>Upcoming hockey</h2>
+        <button id="refresh" class="link-btn" type="button">↻ Check for new games</button>
+      </div>
+      <div id="days"></div>
+      <p id="updated" class="muted"></p>
+    </section>
+
+    <p id="loading" class="muted">Loading…</p>
+  </main>
+
+  <footer class="wrap muted small">
+    <p>Need to cancel a game you're already registered for? Call the rec centre at <a id="phone" href="tel:2503349622">250-334-9622</a>.</p>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
