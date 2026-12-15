@@ -77,6 +77,7 @@
     if (r?.status === "booked") return { cls: "ok", text: "✅ You're registered" };
     const wantedNow = isPicked(w, g) || weeklyRuleFor(w, g);
     if (!wantedNow) return null;
+    if (r?.status === "conflict") return { cls: "warn", text: "📅 Already booked into another game at that time" };
     if (r?.status === "full") return { cls: "bad", text: "❌ It filled up before we got in" };
     if (r?.status === "needs-payment") return { cls: "warn", text: "⚠️ Checkout asked for payment. Please book this one yourself." };
     if (r?.status === "not-found") return { cls: "warn", text: "⚠️ This game was removed from the schedule" };
