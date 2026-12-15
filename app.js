@@ -189,7 +189,7 @@
     localStorage.setItem("hockeyPending", JSON.stringify({ at: Date.now(), wanted: next }));
     render();
     try {
-      await dispatch("save.yml", { wanted: JSON.stringify({ games: next.games, weekly: next.weekly }) });
+      await dispatch("save.yml", { wanted: JSON.stringify({ sentAt: Date.now(), games: next.games, weekly: next.weekly }) });
       notice(message, "ok");
     } catch (e) {
       localStorage.removeItem("hockeyPending");
