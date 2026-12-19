@@ -1,3 +1,3 @@
-# Hockey sign-ups
+# Retired
 
-The website for [hockey-booker](https://github.com/PolicyStream/hockey-booker) (private). Source of truth is `site/` there; this repo only hosts it on GitHub Pages. It contains no personal data: the access key comes from the personal link.
+This project was shut down and its contents removed.
